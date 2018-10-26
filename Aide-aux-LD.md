@@ -4,7 +4,7 @@
 * Les tourelles tirent devant elles, peut importe leur sens ;
 * L'instance variable "ShootTimer" doit être changer pour créer des patterns - voir le niveau démo ;
 * Si jamais la tourelle ne tire pas ou dans la mauvaise direction, changez cette valeur ;
-* L'instance variable "AmmoType" vous permet de demander à tirer des "Fireball" ou des "Arrow" (une fois que j'aurais les flèches) ;
+* L'instance variable "AmmoType" vous permet de demander à tirer des "fireball" ou des "arrow" (une fois que j'aurais les flèches) ;
 
 
 ## Portes : 
