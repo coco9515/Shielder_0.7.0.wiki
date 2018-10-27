@@ -7,9 +7,9 @@
 * L'instance variable "AmmoType" vous permet de demander à tirer des "fireball" ou des "arrow" (une fois que j'aurais les flèches) ;
 
 
-## Portes : 
-* Les portes DOIVENT avoir leur instance variable "IsTriggerActive" numéroté d'après quel porte il s'agît depuis le début du jeu - la toute première du jeu a le numéro 1, la deuxième du même niveau le numéro 2 et la porte suivante au niveau suivant a le numéro 3 ;
-* Les portes nécessites qu'un levier soit activé pour s'ouvrir - un levier active toujours la prochaine porte d'après l'ordre expliqué ci-dessus ;
+## Portes & levier : 
+* Les portes DOIVENT avoir leur instance variable "IsTriggerActive" numéroté d'après quel porte il s'agît depuis le début du jeu - la toute première du jeu a le numéro 1, la deuxième du même niveau le numéro 2 et la porte suivante au niveau suivant a le numéro 3 - C'est OBLIGATOIRE car chaque porte doit avoir un numéro différent ! ;
+* Les portes nécessites qu'un levier soit activé pour s'ouvrir - il faut donc que le levier a son instance variable "NumeroPorte" au même chiffre que la porte qu'il ouvre ;
 
 
 ## Piques : 
